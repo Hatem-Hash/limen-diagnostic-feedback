@@ -1,0 +1,12 @@
+python 3.10.22
+jax 0.6.2
+jaxlib 0.6.2
+flax 0.10.7
+optax 0.2.8
+distrax 0.1.5
+xminigrid 0.9.3
+brax 0.14.1
+openai 2.36.0
+devices [CpuDevice(id=0)]
+modal client 1.6.2 (added 2026-10-21, additions only)
+flatbuffers 25.12.19 (added 2026-10-22, for jax.export serialisation)

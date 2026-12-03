@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+LIMEN/.venv/
+LIMEN/*.egg-info/
+# data (shared separately) and outputs the scripts regenerate
+runs/
+pilot/results/
+DATA_README.md
+analysis/results/
+figures/fig2_data.js
+bridge/logs/
+smoke/runs/
+.env
