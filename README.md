@@ -85,7 +85,7 @@ This needs a [Modal](https://modal.com) account for the GPUs (run `modal setup` 
    LIMEN/.venv/Scripts/modal.exe run modal_app/pilot_gpu.py::pilot --task hard_rule_chain --seeds 1 --budget screening
    & $py pilot/freeze_tests.py
    ```
-4. **Run the searches and their final retrains.** Both versions run for each k, and search k uses seed 42 + k. The results are written to `runs/`, in the same layout as the data.
+4. **Run the searches and their final retrains.** Both versions run for each k, and search k uses seed 42 + k. The results are written to `runs/`, in the same layout as the data. Rename the stored `runs/` folder first, as the batch skips searches that are already complete.
    ```powershell
    $env:LIMEN_MODAL_APP = "limen-diag-worker-fb"
    & $py experiments/run_batch.py --ks 0 1 2 3 4 5 6 7 8 9 --mode full
