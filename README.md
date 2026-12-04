@@ -16,6 +16,7 @@ This is the code for the term paper. LIMEN is an evolutionary search in which an
 | `figures/` | The results figures (HTML, drawn from the output of `analysis/fig2_data.py`) |
 | `smoke/` | Free checks at a tiny CPU budget |
 | `env/` | Package versions, and the GPU worker's requirements |
+| `runs/`, `pilot/results/` | The data: the 28 stored searches and the calibration results (see `DATA_README.md`) |
 
 ## Setup
 
@@ -35,7 +36,7 @@ $py = "LIMEN/.venv/Scripts/python.exe"
 
 ## Data
 
-The data are the stored searches; no external dataset is used. Download `Hatem_Hashlamon_data.zip` from the link in the paper's Data Availability section, then extract it into this folder. Afterwards, `runs/` and `pilot/results/` should sit next to `analysis/`. The `DATA_README.md` inside the archive describes every file.
+The data are the stored searches, included here in `runs/` and `pilot/results/`; no external dataset is used. `DATA_README.md` describes every file.
 
 ## 1. Reproduce the paper's numbers and figures (free)
 

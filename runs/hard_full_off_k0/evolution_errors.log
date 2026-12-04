@@ -1,0 +1,3 @@
+2026-10-23 17:44:43 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': "claude-code bridge: You've hit your session limit · resets 5:50pm (Asia/Jerusalem)"}}
+2026-10-23 17:44:43 ERROR limen.controller: [Iter 14] Worker failed
+2026-10-23 19:13:42 ERROR limen.evaluator: Short training failed: Protocol error

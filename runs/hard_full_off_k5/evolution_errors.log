@@ -1,0 +1,4 @@
+2026-11-06 20:17:59 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute 'version' (most likely due to a circular import)
+2026-11-07 00:18:01 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute '_src' (most likely due to a circular import)
+2026-11-07 01:31:15 ERROR limen.controller: [Iter 27] Worker failed
+2026-11-07 01:31:25 ERROR limen.controller: [Iter 28] Worker failed

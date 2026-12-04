@@ -1,0 +1,9 @@
+2026-11-09 20:43:14 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute 'version' (most likely due to a circular import)
+2026-11-13 15:47:26 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs'}}
+2026-11-13 15:47:26 ERROR limen.controller: [Iter 26] Worker failed
+2026-11-13 15:48:23 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs'}}
+2026-11-13 15:48:23 ERROR limen.controller: [Iter 27] Worker failed
+2026-11-13 15:49:21 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs'}}
+2026-11-14 11:11:46 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs'}}
+2026-11-14 11:11:46 ERROR limen.controller: [Iter 26] Worker failed
+2026-11-14 12:34:37 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute 'version' (most likely due to a circular import)

@@ -1,0 +1,2 @@
+2026-11-16 15:48:08 ERROR limen.evaluator: Short training failed: module 'tensorflow_probability.python.internal.backend.numpy' has no attribute 'ops'
+2026-11-16 20:28:05 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute 'version' (most likely due to a circular import)

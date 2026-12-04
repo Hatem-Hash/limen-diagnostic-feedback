@@ -1,0 +1,77 @@
+{
+  "best_program_id": "c1a5b990-1878-43d9-b4aa-7e55337db4ac",
+  "current_island": 1,
+  "island_generations": [
+    12,
+    9,
+    9
+  ],
+  "last_migration_gen": 0,
+  "total_added": 30,
+  "archive": [
+    "b729dfc9-16f9-4114-b0d2-827dad568324",
+    "01750832-bfd9-418f-8959-53e67561704c",
+    "c9dbb5d1-ed15-4c6d-acfa-da6af9a86c5a",
+    "a0f3d221-de1b-4212-99c8-3dd5cbc0ba90",
+    "0c1fba2b-4c4f-4320-b485-f845ac434318",
+    "7296f502-644d-4568-845e-91b95c436a53",
+    "c1a5b990-1878-43d9-b4aa-7e55337db4ac",
+    "fa3de079-8742-4276-815e-b8c4171a56f9",
+    "edb9ff5c-53d2-4dae-acbc-99bdcc6e748c",
+    "efebf078-6453-4aec-8117-f4723483f9ee",
+    "c97070e1-9afa-48a1-89fb-61e3e522bb9c",
+    "3549ff63-db64-42b4-85a5-08ea9c330181"
+  ],
+  "islands": [
+    [
+      "949b4cea-22dc-4fc7-911d-11e36925a854",
+      "a91e6a8c-d6f1-41bd-9c2e-28b1c60ec8bb",
+      "bfe659a6-1f48-4626-b0f9-26b4c78444ea",
+      "e278ae32-dcf0-4490-8248-57627bec142c",
+      "9bfd7e83-24a9-42ca-b456-73f0299c5f8c",
+      "16e21c4c-f21e-4efa-bc06-ecf9a31df7f5",
+      "b729dfc9-16f9-4114-b0d2-827dad568324",
+      "cbbfe621-b0b3-4d31-806d-1e7923c29e91",
+      "9317f8b9-7ff5-4635-b260-ab4bb55b4afd",
+      "f0db836a-9bdc-48e7-a1a3-222f5172d758",
+      "1b9c2dd3-211c-46af-8149-c39f041ba8c2",
+      "c1a5b990-1878-43d9-b4aa-7e55337db4ac",
+      "fa3de079-8742-4276-815e-b8c4171a56f9",
+      "c97070e1-9afa-48a1-89fb-61e3e522bb9c",
+      "e2619170-eb50-4214-904f-3d0c67778207",
+      "34a06553-fcc0-48e9-a24e-97c3a2b417b0",
+      "a3f56f3c-f531-4c4a-931b-4f212c7ec56d",
+      "3549ff63-db64-42b4-85a5-08ea9c330181",
+      "95fbc45b-5b9a-4e82-9904-b74c112ab51f",
+      "fa1046d8-f47a-43b6-b6f7-ecf911bed6d8",
+      "c9dbb5d1-ed15-4c6d-acfa-da6af9a86c5a",
+      "90e9c982-026d-4413-a999-c0a91b1df6e7",
+      "b6f9bfc5-420e-4268-9110-1b3625b63313",
+      "26c54558-57ba-46cf-95b7-0c07022a73e4"
+    ],
+    [],
+    []
+  ],
+  "grid": [
+    {
+      "2-2": "b729dfc9-16f9-4114-b0d2-827dad568324",
+      "4-4": "c1a5b990-1878-43d9-b4aa-7e55337db4ac",
+      "3-4": "c9dbb5d1-ed15-4c6d-acfa-da6af9a86c5a",
+      "4-3": "fa3de079-8742-4276-815e-b8c4171a56f9",
+      "4-2": "3549ff63-db64-42b4-85a5-08ea9c330181",
+      "3-3": "c97070e1-9afa-48a1-89fb-61e3e522bb9c"
+    },
+    {},
+    {}
+  ],
+  "feature_stats": {
+    "reward_complexity": {
+      "min": 977.0,
+      "max": 2666.0
+    },
+    "obs_dimensionality": {
+      "min": 27.0,
+      "max": 170.0
+    }
+  }
+}

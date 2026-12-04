@@ -1,0 +1,73 @@
+{
+  "best_program_id": "e6910f1a-8bd5-44e8-8993-a26033aff0dd",
+  "current_island": 1,
+  "island_generations": [
+    12,
+    9,
+    9
+  ],
+  "last_migration_gen": 0,
+  "total_added": 30,
+  "archive": [
+    "0cfad509-9a8d-428c-bcfa-01b98ac63ce3",
+    "f7150045-1fa7-4000-ada0-59e24a09e8d9",
+    "e6910f1a-8bd5-44e8-8993-a26033aff0dd",
+    "2b628ebf-ae0a-47f9-8742-c8c67f71513b",
+    "68cca473-6980-4597-8235-2ea84d571694",
+    "73d797a9-4c91-4657-a1ed-9ff76dd3f524"
+  ],
+  "islands": [
+    [
+      "e2948afd-5930-4b98-aeb5-8ae1887b9942",
+      "964be019-bf33-48d7-9fe0-3f53ec07f879",
+      "6f881d77-987d-4b37-96b2-f9d228e7c2e8",
+      "73d797a9-4c91-4657-a1ed-9ff76dd3f524",
+      "51353565-addf-465f-9e7b-0c855ee276e7",
+      "9821f85c-1e51-4aeb-8aec-a16af37b627a",
+      "0cfad509-9a8d-428c-bcfa-01b98ac63ce3",
+      "2fa29e7a-5dbf-4f33-8497-3fa0260a53e9",
+      "2183e6b5-97c6-4925-ba0e-fd3cd1b11597",
+      "235b603e-63ee-4805-a5f1-a73b91a045a0",
+      "02686fc1-e8c1-43ea-afa6-bea8191645a6",
+      "34bc5207-8468-4eec-841b-83a36f6e8440",
+      "844e0c26-71a3-4ecd-b5e6-3bf4c6872515",
+      "68cca473-6980-4597-8235-2ea84d571694",
+      "482b7efd-e802-4252-9c7b-14789a6e5ac5",
+      "11183c0d-d389-4b5f-a008-d989f9a824e6",
+      "9ad09b26-fb74-4d0a-b7da-8fe180f534fa",
+      "53f72019-0bf4-43b8-988c-a5bb3e65c64f",
+      "8be8412a-0eba-4c47-8daa-779af58bbd8d",
+      "e6910f1a-8bd5-44e8-8993-a26033aff0dd",
+      "9692011b-b2cd-4ad6-bd4d-f0600790f35b",
+      "24796918-2232-4251-a656-da3be033f586",
+      "417305f0-c42f-4d5c-9a2d-de0a4f20899b",
+      "fb77caf8-54d2-43bf-8678-8dff22dac47c",
+      "5abbabe8-2ab7-4285-9b92-ce500a14783f",
+      "f4626f19-a7a3-4260-a864-3a59908fd05e",
+      "d264872b-1338-46d9-ab3b-c1e4617e297b",
+      "0226e5fd-4faf-4cf5-885c-9605da3ad834"
+    ],
+    [],
+    []
+  ],
+  "grid": [
+    {
+      "2-2": "0cfad509-9a8d-428c-bcfa-01b98ac63ce3",
+      "4-2": "e6910f1a-8bd5-44e8-8993-a26033aff0dd",
+      "3-2": "73d797a9-4c91-4657-a1ed-9ff76dd3f524",
+      "1-2": "68cca473-6980-4597-8235-2ea84d571694"
+    },
+    {},
+    {}
+  ],
+  "feature_stats": {
+    "reward_complexity": {
+      "min": 933.0,
+      "max": 1485.0
+    },
+    "obs_dimensionality": {
+      "min": 347.0,
+      "max": 347.0
+    }
+  }
+}

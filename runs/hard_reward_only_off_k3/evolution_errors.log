@@ -1,0 +1,5 @@
+2026-11-23 12:39:16 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: '}}
+2026-11-23 12:39:16 ERROR limen.controller: [Iter 8] Worker failed
+2026-11-23 12:40:45 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: '}}
+2026-11-23 12:40:45 ERROR limen.controller: [Iter 9] Worker failed
+2026-11-23 12:41:33 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': 'claude-code bridge: '}}

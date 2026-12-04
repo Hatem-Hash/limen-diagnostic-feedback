@@ -1,0 +1,21 @@
+{
+  "diagnostics_shown": false,
+  "episodes": 50,
+  "gpu": "modal",
+  "search_seed": 42,
+  "seed_offset": 77777,
+  "thresholds": {
+    "min_events": 5,
+    "farming_pickups_per_ep": 3.0,
+    "flood_ratio": 0.5,
+    "slow_gap": 0.15,
+    "slow_min_success": 0.1,
+    "degenerate_action_share": 0.5,
+    "degenerate_forward_share": 0.9,
+    "near_random_entropy": 0.95,
+    "weak_nonzero_share": 0.01,
+    "low_success": 0.05,
+    "distractor_episode_share": 0.3,
+    "max_warnings": 3
+  }
+}

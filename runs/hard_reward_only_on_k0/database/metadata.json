@@ -1,0 +1,69 @@
+{
+  "best_program_id": "fe6e1db3-8cd9-409e-b6f1-586470a8307b",
+  "current_island": 1,
+  "island_generations": [
+    12,
+    9,
+    9
+  ],
+  "last_migration_gen": 0,
+  "total_added": 26,
+  "archive": [
+    "db891dba-aa51-48e8-88c4-38108896f1e1",
+    "fe6e1db3-8cd9-409e-b6f1-586470a8307b",
+    "46d47cda-5e12-469e-90fc-1f71282cb532",
+    "7e63527b-b788-4999-8937-4e6a1ee08ef2"
+  ],
+  "islands": [
+    [
+      "46d47cda-5e12-469e-90fc-1f71282cb532",
+      "6d932cde-c3d1-4639-a266-db34de66660e",
+      "9f5aee8d-1689-43bc-958f-b5bdda61a413",
+      "db891dba-aa51-48e8-88c4-38108896f1e1",
+      "d58e7fe6-8cc2-4c3c-bf42-6f5c18099680",
+      "eaf79d97-92eb-4781-ab76-277f56fae2c3",
+      "64913cf0-017e-4af7-89bd-e3f35854fdbf",
+      "1b8330c5-ef70-473e-9eb6-f1b42894a6df",
+      "7e9f0afd-b8e6-4c58-9584-f361e06b171b",
+      "656ae997-c089-49bf-848f-0f9ad7b0c2a6",
+      "a4aaf7a8-84e3-4cd9-9ff1-a801b26f33f2",
+      "e539e0df-918d-4858-a929-31b0325e9724",
+      "fe6e1db3-8cd9-409e-b6f1-586470a8307b",
+      "20f36e8f-1f33-48fc-90ce-756d3fd79bc8",
+      "96601dcc-a946-42be-a424-82b428771c09",
+      "52f4cc39-594c-4986-ad35-2dccb4eea24e",
+      "b16572d4-5ee2-4968-8b9b-0b9a3a34c1fb",
+      "381170f3-a06c-4443-a6e1-f3b84780a6a3",
+      "7e63527b-b788-4999-8937-4e6a1ee08ef2",
+      "b09b3324-009f-496d-b279-60f3559a4dc9",
+      "6817c37b-8aed-450d-b498-5bed4da60d9f",
+      "fb8f89f0-1357-4156-92d7-aa81a35c7de2",
+      "a14f1855-67ec-43d9-8d1a-42035495e765",
+      "ca28bbb8-4067-450b-83f7-06a2e55614a7",
+      "46c7a7ed-099c-4d8c-9c8a-8af0e22109fa",
+      "9a71af22-1d31-405f-bf09-2e4263471160"
+    ],
+    [],
+    []
+  ],
+  "grid": [
+    {
+      "2-2": "db891dba-aa51-48e8-88c4-38108896f1e1",
+      "4-2": "fe6e1db3-8cd9-409e-b6f1-586470a8307b",
+      "3-2": "46d47cda-5e12-469e-90fc-1f71282cb532",
+      "1-2": "7e63527b-b788-4999-8937-4e6a1ee08ef2"
+    },
+    {},
+    {}
+  ],
+  "feature_stats": {
+    "reward_complexity": {
+      "min": 1016.0,
+      "max": 1942.0
+    },
+    "obs_dimensionality": {
+      "min": 347.0,
+      "max": 347.0
+    }
+  }
+}

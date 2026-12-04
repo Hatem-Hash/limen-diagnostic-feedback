@@ -1,0 +1,88 @@
+{
+  "best_program_id": "dae6acac-5491-4b74-a40f-a1dd9737fdf5",
+  "current_island": 1,
+  "island_generations": [
+    12,
+    9,
+    9
+  ],
+  "last_migration_gen": 0,
+  "total_added": 29,
+  "archive": [
+    "16b7156c-cc13-4bd2-863b-dc7a2e3d53c5",
+    "9fdef660-8a6f-487f-aaba-e19ba23d90db",
+    "92b03fd0-4940-4c48-85c3-befb4f1b585b",
+    "6a9245f8-6571-4aa7-88bc-3b7d42db883a",
+    "c146f54f-613d-48c7-a498-9dcd0216ce82",
+    "74efa289-7697-432b-8b3a-9f18b06c5985",
+    "22e9ea72-9831-4aaa-9e0e-fdffee748a8d",
+    "37c30ea7-4705-4a3e-b813-2f5c68e2a46b",
+    "3cc5c8b0-9fcb-43ff-9cb5-ea8d19d51932",
+    "8d9b4fb3-c1e2-4d57-bb9a-b0123985ce2f",
+    "c210d723-0109-45aa-a79f-7145d21eeee3",
+    "dae6acac-5491-4b74-a40f-a1dd9737fdf5",
+    "e9307684-c692-4758-85a0-0913a383b924"
+  ],
+  "islands": [
+    [
+      "89e2a3a4-2976-4262-bb6d-5eaf41f128ba",
+      "719f9871-4b5c-43b0-9118-e445ec835bfd",
+      "65160e0b-4da5-4d7b-8b9f-0139d086ccf9",
+      "c6aa70d0-f0c9-4a44-be52-ffbfce68f949",
+      "fd68c816-be89-4284-8a2e-d85a35152ec4",
+      "d018c6dc-5bce-4195-9328-1ce31213d8cf",
+      "8d9b4fb3-c1e2-4d57-bb9a-b0123985ce2f",
+      "dae6acac-5491-4b74-a40f-a1dd9737fdf5",
+      "c146f54f-613d-48c7-a498-9dcd0216ce82",
+      "37c30ea7-4705-4a3e-b813-2f5c68e2a46b",
+      "74efa289-7697-432b-8b3a-9f18b06c5985",
+      "ed82b129-d22b-400f-a13b-2b1c6b19fb5d",
+      "6a9245f8-6571-4aa7-88bc-3b7d42db883a",
+      "f25f3711-e6ee-4c36-979c-fdb9c4356f72",
+      "a8b37855-068a-4e49-9a4f-cd12bacc6ea0",
+      "48916e16-d426-4238-bd23-15030d4879d8",
+      "92b03fd0-4940-4c48-85c3-befb4f1b585b",
+      "3cc5c8b0-9fcb-43ff-9cb5-ea8d19d51932",
+      "e9307684-c692-4758-85a0-0913a383b924",
+      "84e8c918-8877-45f2-aa65-8f3427fbdc98",
+      "0f6010e6-bc03-431e-9458-de72f4f1b431",
+      "16b7156c-cc13-4bd2-863b-dc7a2e3d53c5",
+      "a375ba8a-6ded-4b2e-94c5-f82f7de2b75e",
+      "c210d723-0109-45aa-a79f-7145d21eeee3",
+      "b18dfa35-8a41-4cb7-9f94-e3f5c82e70a8",
+      "9fdef660-8a6f-487f-aaba-e19ba23d90db",
+      "21455d0f-3680-4d1e-b576-3ed6df59429d",
+      "ea67dd46-78a0-47f5-b16f-d3a441d89987"
+    ],
+    [],
+    []
+  ],
+  "grid": [
+    {
+      "2-2": "16b7156c-cc13-4bd2-863b-dc7a2e3d53c5",
+      "4-4": "9fdef660-8a6f-487f-aaba-e19ba23d90db",
+      "0-4": "92b03fd0-4940-4c48-85c3-befb4f1b585b",
+      "4-2": "6a9245f8-6571-4aa7-88bc-3b7d42db883a",
+      "3-3": "c146f54f-613d-48c7-a498-9dcd0216ce82",
+      "2-3": "74efa289-7697-432b-8b3a-9f18b06c5985",
+      "1-4": "dae6acac-5491-4b74-a40f-a1dd9737fdf5",
+      "1-3": "37c30ea7-4705-4a3e-b813-2f5c68e2a46b",
+      "1-1": "3cc5c8b0-9fcb-43ff-9cb5-ea8d19d51932",
+      "1-0": "8d9b4fb3-c1e2-4d57-bb9a-b0123985ce2f",
+      "1-2": "c210d723-0109-45aa-a79f-7145d21eeee3",
+      "2-4": "e9307684-c692-4758-85a0-0913a383b924"
+    },
+    {},
+    {}
+  ],
+  "feature_stats": {
+    "reward_complexity": {
+      "min": 910.0,
+      "max": 1270.0
+    },
+    "obs_dimensionality": {
+      "min": 25.0,
+      "max": 70.0
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "best_program_id": "8c6bcebb-5ada-47cd-b2c7-a4c1e7c358e9",
+  "current_island": 1,
+  "island_generations": [
+    12,
+    9,
+    9
+  ],
+  "last_migration_gen": 0,
+  "total_added": 30,
+  "archive": [
+    "8c6bcebb-5ada-47cd-b2c7-a4c1e7c358e9",
+    "6778c1f2-6195-494c-8a65-830690c7420c",
+    "40e48080-a1d7-48b5-b696-2b0b2313fde7"
+  ],
+  "islands": [
+    [
+      "6778c1f2-6195-494c-8a65-830690c7420c",
+      "f3e4f348-2476-40e3-b33e-762f42035ba2",
+      "0d1a4b41-7b3f-4f9a-83f5-f5111713657d",
+      "6842ed12-2f68-4e48-aca9-f762f0c16e89",
+      "40e02b1f-0728-484f-abad-a80efe5a581e",
+      "40e48080-a1d7-48b5-b696-2b0b2313fde7",
+      "90ce8719-cb90-4cfe-b0e4-8d6e4915dcc8",
+      "5665d387-72ed-4ad9-8eb7-fd189c92abc6",
+      "9139b04c-64e4-450b-9b0c-223ce31e4551",
+      "21575cad-5577-450f-819c-e299e87dee90",
+      "f1611f21-7746-4c03-911b-cc9e1191fe04",
+      "1c615821-aa25-4fdc-bb5a-0e7fa17de8ce",
+      "c73a9827-b5b5-42e1-852e-457bfcd76523",
+      "e8b5c3d9-07de-491b-8f17-d7c3ce6c81a7",
+      "9ab68250-a002-4c75-87b2-0e7d6071bd04",
+      "a3d80011-009d-4edf-8f80-7b80b756e44c",
+      "51761005-3a68-4dd8-a093-1004aa640fac",
+      "9f2548b8-4a6f-472c-8707-beb1fae5b714",
+      "4fd22eda-bc38-4bd4-8c7a-a6327b98d9fa",
+      "8c6bcebb-5ada-47cd-b2c7-a4c1e7c358e9",
+      "f248667f-ade7-420e-91d8-1cfc4bc38a9b",
+      "9e2c14a3-2f03-4672-ab83-14a80c30a950",
+      "46e33009-e263-40f6-9262-95cc11fac39e",
+      "5fec06b7-f919-438f-8142-0333f76f785f",
+      "cb16303f-ba74-44e0-9e5e-6e14b2bafccb",
+      "de74ae17-d0fb-413f-a43e-ac3c2f08ee16",
+      "519255ad-845d-4c10-a087-212a48dbe574",
+      "4582f34a-1ae3-43de-b780-3b0ea19871d2",
+      "88ffdc80-e9e1-4280-b3b0-9fabaf14da51",
+      "95248bf0-b14a-48c6-aec4-2d99a165500c"
+    ],
+    [],
+    []
+  ],
+  "grid": [
+    {
+      "2-2": "8c6bcebb-5ada-47cd-b2c7-a4c1e7c358e9",
+      "4-2": "6778c1f2-6195-494c-8a65-830690c7420c",
+      "3-2": "40e48080-a1d7-48b5-b696-2b0b2313fde7"
+    },
+    {},
+    {}
+  ],
+  "feature_stats": {
+    "reward_complexity": {
+      "min": 1011.0,
+      "max": 1639.0
+    },
+    "obs_dimensionality": {
+      "min": 347.0,
+      "max": 347.0
+    }
+  }
+}

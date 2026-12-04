@@ -1,0 +1,139 @@
+{
+  "iteration": 30,
+  "total_llm_tokens": 1677291,
+  "total_input_tokens": 1477035,
+  "total_output_tokens": 200256,
+  "tokens_by_model": {
+    "claude-sonnet-4-6": [
+      1477035,
+      200256
+    ]
+  },
+  "est_llm_cost_usd": 0.0,
+  "total_eval_time": 32325.68815636635,
+  "wall_time": 2841.6,
+  "task_description": "Pick up the blue pyramid (transforms to green ball), place near yellow hex.",
+  "evolution_mode": "full",
+  "config": {
+    "max_iterations": 30,
+    "candidates_per_iteration": 1,
+    "checkpoint_interval": 1,
+    "log_level": "INFO",
+    "log_dir": null,
+    "random_seed": 50,
+    "evolution_mode": "full",
+    "task_description": null,
+    "environment": {
+      "env_id": "XLand-MiniGrid-R4-13x13",
+      "benchmark_id": null,
+      "ruleset_id": null,
+      "ruleset_file": "LIMEN/rulesets/hard_rule_chain.py",
+      "view_size": 7,
+      "max_steps": null,
+      "adapter_type": "xminigrid_diag_remote",
+      "context_file": "contexts/xminigrid.md"
+    },
+    "training": {
+      "num_envs": 8192,
+      "num_steps": 16,
+      "update_epochs": 1,
+      "num_minibatches": 16,
+      "total_timesteps": 3000000,
+      "total_timesteps_full": 5000000,
+      "lr": 0.001,
+      "lr_schedule": "linear",
+      "clip_eps": 0.2,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.01,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "eval_episodes": 80,
+      "eval_episodes_for_fitness": 50,
+      "eval_max_steps": 400,
+      "seed": 50,
+      "num_seeds": 3,
+      "enable_bf16": false,
+      "hidden_dim": 256,
+      "rnn_hidden_dim": 512,
+      "rnn_num_layers": 1,
+      "head_hidden_dim": 256,
+      "action_emb_dim": 16,
+      "brax_policy_layers": null,
+      "brax_value_layers": null,
+      "brax_episode_length": 500,
+      "brax_unroll_length": 10,
+      "brax_updates_per_batch": 8,
+      "brax_batch_size": 1024,
+      "brax_num_evals": 20
+    },
+    "interface": {
+      "max_obs_dim": 512,
+      "include_action_transform": false
+    },
+    "crash_filter": {
+      "stage0_timeout": 5,
+      "stage1_timeout": 10,
+      "stage2_timeout": 30,
+      "retry_on_crash": true,
+      "max_crash_retries": 1
+    },
+    "evaluator": {
+      "timeout": 900,
+      "max_retries": 2,
+      "cascade_evaluation": true,
+      "cascade_thresholds": [
+        0.01
+      ],
+      "parallel_evaluations": 1,
+      "enable_artifacts": true,
+      "max_artifact_storage": 104857600
+    },
+    "llm": {
+      "api_base": "http://127.0.0.1:8765/v1",
+      "api_key": null,
+      "model_name": "claude-sonnet-4-6",
+      "temperature": 0.7,
+      "top_p": null,
+      "max_tokens": 64000,
+      "timeout": 700000,
+      "retries": 3,
+      "retry_delay": 1.0,
+      "reasoning_effort": null,
+      "models": []
+    },
+    "database": {
+      "db_path": null,
+      "in_memory": true,
+      "population_size": 200,
+      "archive_size": 50,
+      "num_islands": 3,
+      "elite_selection_ratio": 0.1,
+      "exploration_ratio": 0.2,
+      "exploitation_ratio": 0.7,
+      "feature_dimensions": [
+        "reward_complexity",
+        "obs_dimensionality"
+      ],
+      "feature_bins": 5,
+      "migration_interval": 20,
+      "migration_rate": 0.1,
+      "random_seed": 50
+    },
+    "prompt": {
+      "num_top_programs": 3,
+      "num_diverse_programs": 2,
+      "num_failure_examples": 2,
+      "include_artifacts": true,
+      "max_artifact_bytes": 20480,
+      "use_stochasticity": true,
+      "num_inspiration_programs": 2
+    },
+    "evolution_trace": {
+      "enabled": true,
+      "include_code": true,
+      "include_prompts": true,
+      "buffer_size": 10
+    }
+  }
+}

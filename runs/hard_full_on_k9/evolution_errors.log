@@ -1,0 +1,5 @@
+2026-11-15 21:00:33 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': "claude-code bridge: Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic API key instead"}}
+2026-11-15 21:00:33 ERROR limen.controller: [Iter 27] Worker failed
+2026-11-15 21:01:43 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': "claude-code bridge: Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic API key instead"}}
+2026-11-15 21:01:43 ERROR limen.controller: [Iter 28] Worker failed
+2026-11-15 21:02:55 ERROR limen.llm_client: OpenAI API error: Error code: 503 - {'error': {'message': "claude-code bridge: Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic API key instead"}}

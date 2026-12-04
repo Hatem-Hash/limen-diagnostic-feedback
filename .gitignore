@@ -2,10 +2,7 @@ __pycache__/
 *.pyc
 LIMEN/.venv/
 LIMEN/*.egg-info/
-# data (shared separately) and outputs the scripts regenerate
-runs/
-pilot/results/
-DATA_README.md
+# outputs the scripts regenerate
 analysis/results/
 figures/fig2_data.js
 bridge/logs/

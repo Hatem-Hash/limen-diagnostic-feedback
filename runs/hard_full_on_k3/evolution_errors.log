@@ -1,0 +1,2 @@
+2026-11-03 13:35:39 ERROR asyncio: Unclosed connection: Channel('api.modal2.com', 443, ..., path=None)
+2026-11-03 22:54:37 ERROR limen.controller: [Iter 30] Worker failed

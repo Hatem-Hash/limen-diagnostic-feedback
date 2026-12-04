@@ -1,0 +1,4 @@
+2026-11-17 14:11:04 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute '_src' (most likely due to a circular import)
+2026-11-17 15:17:20 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute 'version' (most likely due to a circular import)
+2026-11-17 17:11:44 ERROR limen.evaluator: Short training failed: partially initialized module 'jax' has no attribute 'tree_util' (most likely due to a circular import)
+2026-11-17 17:43:28 ERROR limen.evaluator: Short training failed: module 'tensorflow_probability.python.internal.backend.numpy' has no attribute 'ops'
