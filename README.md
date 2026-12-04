@@ -18,6 +18,36 @@ This is the code for the term paper. LIMEN is an evolutionary search in which an
 | `env/` | Package versions, and the GPU worker's requirements |
 | `runs/`, `pilot/results/` | The data: the 28 stored searches and the calibration results (see `DATA_README.md`) |
 
+## How the code works
+
+LIMEN's code is not changed. `diag/run_experiment.py` starts LIMEN's own `run.py` with two of its parts replaced by ours: the training adapter, which also records behaviour, and the prompt builder, which adds our section. The switch `--diagnostics on|off` decides whether the section is shown; everything else is the same in both versions.
+
+**One round of a search** (30 rounds per search):
+
+| Step | Where |
+|---|---|
+| LIMEN picks a parent design from its archive and builds the prompt | `LIMEN/limen/` |
+| Ours only: the section with the parent's measurements and warnings is added to the prompt | `diag/prompts.py`, `diag/diagnostics.py` |
+| The LLM writes the child design | LIMEN, through `bridge/claude_code_bridge.py` |
+| The child is trained as in stock LIMEN, on a Modal GPU | `diag/adapter.py`, `diag/remote_train.py`, `modal_app/worker.py` |
+| The trained agent plays 50 recorded games, and the measurements are stored with the design | `diag/rollout.py` |
+| Every prompt and every evaluation is logged | `diag/run_log.py` |
+
+**Where the paper's terms are in the code:**
+
+| In the paper | In the code |
+|---|---|
+| The measurements | `summarize()` in `diag/rollout.py` |
+| The warnings D2–D8 | `diagnose()` in `diag/diagnostics.py` |
+| Their thresholds, frozen after the calibration | `THRESHOLDS` in `diag/settings.py` |
+| Our section as the LLM saw it (Appendix B) | `render()` in `diag/diagnostics.py` |
+| The section is always shown, unlike LIMEN's other feedback | `diag/prompts.py` |
+| Search k uses seed 42 + k, and the order of the two versions alternates | `experiments/run_batch.py` |
+| Budgets: 30 rounds, 3M steps for screening and 5M for full training | `experiments/hard_rule_chain.yaml` |
+| The final retrain: 6M steps on seeds 1000–1009 | `experiments/final_retrain.py` |
+| The six designs with a known flaw (calibration) | `pilot/interfaces/hard_rule_chain/` |
+| The permutation test | `analysis/primary_result.py` |
+
 ## Setup
 
 You need Python 3.10. The commands below are for Windows PowerShell and are run from this folder. On Linux or macOS, use `LIMEN/.venv/bin/python` in their place.

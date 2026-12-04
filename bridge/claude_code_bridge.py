@@ -8,8 +8,8 @@ LIMEN only speaks the OpenAI Chat Completions API. This server accepts those req
   * no tools, no settings/MCP/CLAUDE.md, no session persistence, thinking off,
   * max output tokens = the request's max_tokens,
   * temperature / top_p = the request's values, applied through Claude Code's documented
-    CLAUDE_CODE_EXTRA_BODY setting (merged into every API request body). Verified 2026-10-21:
-    temperature 5 is rejected by the API ("range: 0..1"), temperature 0 gives identical outputs.
+    CLAUDE_CODE_EXTRA_BODY setting (merged into every API request body; an out-of-range
+    temperature is rejected by the API, so the value does reach it).
 LIMEN needs no code change: point `llm.api_base` at this server.
 
 Known difference from a direct API call:
@@ -35,7 +35,7 @@ import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-# "You've hit your session limit · resets 5:50pm" (CLI 2.1.308) was missed by the first version and cost a round.
+# Messages meaning the subscription limit was hit: the call is held and retried, not counted as a failure.
 LIMIT_RE = re.compile(r"usage limit|session limit|weekly limit|hit your (?:\w+ )?limit|rate.?limit|limit reached|"
                       r"resets? at|resets \d|too many requests|overloaded|"
                       # Account problems (11-13, 11-15): the login expired and "can't use your Claude subscription,
@@ -72,7 +72,7 @@ def run_claude(args, system: str, user: str, model: str, max_tokens: int, sampli
                "--disable-slash-commands", "--settings", '{"alwaysThinkingEnabled":false}',
                "--output-format", "json"]
         # DISABLE_PROMPT_CACHING: every LIMEN prompt is different, so the CLI's cache was written (~43k tokens,
-        # billed at 1.25x input) on every call and almost never read back (1 + 1 logs, 2026-10-23).
+        # billed at 1.25x input) on every call and almost never read back.
         env = dict(os.environ, MAX_THINKING_TOKENS="0", CLAUDE_CODE_MAX_OUTPUT_TOKENS=str(max_tokens),
                    DISABLE_PROMPT_CACHING="1")
         if sampling:  # thinking is off, so the API accepts a non-default temperature

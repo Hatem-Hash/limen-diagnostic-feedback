@@ -151,7 +151,7 @@ class XMinigridDiagRemoteAdapter(XMinigridDiagAdapter):
     @staticmethod
     def _program_text(blob):
         """The exported program without its source locations (debug metadata only: the same design built
-        from two call sites differs in nothing else; checked 2026-10-24)."""
+        from two call sites differs in nothing else)."""
         import re
         from jax import export as jex
         text = re.sub(r"loc\([^\n]*?\)|#loc\d*[^\n]*", "", jex.deserialize(bytearray(blob)).mlir_module())
@@ -198,7 +198,7 @@ class XMinigridDiagRemoteAdapter(XMinigridDiagAdapter):
             # training_time: the call's wall time shared across its seeds (includes compile, like LIMEN's)
             results.append((final_ts, loss_info, wall / len(outputs)))
         self.last_remote_timing = dict(timing, wall_s=wall, pc_prepare_s=ctx["prepare_s"])
-        # logging only (2026-10-24): where each GPU call's time goes, for cost analysis
+        # logging only: where each GPU call's time goes, for cost analysis
         from diag import run_log
         run_log.note("gpu_call", seeds=len(outputs), total_timesteps=total_timesteps, **self.last_remote_timing)
         return results

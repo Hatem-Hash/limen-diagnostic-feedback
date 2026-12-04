@@ -98,8 +98,8 @@ def main():
     with open(cond_path, "w") as f:
         json.dump(condition, f, indent=2)
 
-    # Logging only (2026-10-24): LIMEN's log file takes DEBUG from every library. Modal's network libraries
-    # then wrote the request headers, including the Modal token secret, into evolution.log. Keep them out.
+    # LIMEN's log file takes DEBUG output from every library; keep the network libraries' request headers
+    # (which include the Modal token) out of it.
     import logging
     for name in ("hpack", "h2", "grpclib", "httpcore", "modal", "asyncio"):
         logging.getLogger(name).setLevel(logging.WARNING)

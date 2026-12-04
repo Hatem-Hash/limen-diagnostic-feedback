@@ -1,4 +1,4 @@
-"""Run-wide settings for the diagnostics add-on (set by diag.run or by test scripts)."""
+"""Run-wide settings for the diagnostics add-on (set by diag/run_experiment.py or by test scripts)."""
 
 import os
 
@@ -13,8 +13,7 @@ EPISODES = 50
 # fitness episodes; a different offset keeps the recording independent of the fitness score.
 SEED_OFFSET = 77777
 
-# Trigger values, calibrated on the Hard known-answer pilot and FROZEN on 2026-10-22 (git tag rules-frozen);
-# do not change them while the study runs.
+# Trigger values, calibrated on the Hard known-answer pilot and frozen before the searches.
 THRESHOLDS = {
     "min_events": 5,              # events needed before judging how an event is rewarded
     "farming_pickups_per_ep": 3.0,
